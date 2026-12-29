@@ -105,6 +105,14 @@ images:
   - image: nginx
     versions:
       - 1.29
+  - image: sourcepole/qwc-base-db
+    versions:
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+      - 18
 
 # Groups for summaries.md: one table per group.
 # A version belongs to a group if its tag equals the group name or is listed
