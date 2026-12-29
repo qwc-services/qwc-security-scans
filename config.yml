@@ -104,7 +104,7 @@ images:
       - latest-2026-lts
   - image: nginx
     versions:
-      - 1.29
+      - 1
   - image: sourcepole/qwc-base-db
     versions:
       - 13
